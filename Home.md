@@ -1,7 +1,5 @@
 Welcome to the toma-game wiki!
 
-# toma-game Wiki
-
 ## プロジェクト概要
 感染者に占拠された学校からの脱出を目指すゲームです。
 各教科の教師NPCと会話して脱出に必要な情報を集め、
