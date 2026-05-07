@@ -1,6 +1,7 @@
 # GitHubの使い方
 
 ## 基本の流れ
+```
 コードを書く
 ↓
 git status（変更ファイルを確認する）
@@ -16,7 +17,7 @@ Pull Requestを出す
 Kou_13thがレビューする
 ↓
 OKならmainブランチにマージされる
-
+```
 ## git statusの使い方
 必ずgit addの前にgit statusで変更ファイルを確認しましょう。
 
