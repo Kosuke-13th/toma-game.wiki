@@ -1,7 +1,6 @@
 ## GitHubについて
-<img width="1297" height="1488" alt="GitHubってなに？" src="https://github.com/user-attachments/assets/8007e07e-705d-4f78-b8e2-3003ca31b830" />
-## 基本の流れ
 ```
+## 基本の流れ
 コードを書く
 ↓
 git status（変更ファイルを確認する）
