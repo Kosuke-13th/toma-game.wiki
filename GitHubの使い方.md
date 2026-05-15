@@ -1,6 +1,6 @@
 ## GitHubについて
 
-
+<img width="713" height="1357" alt="GitHubってなに？" src="https://github.com/user-attachments/assets/4f447866-0571-4357-a9ef-70d5a751098b" />
 
 ## 基本の流れ
 ```
